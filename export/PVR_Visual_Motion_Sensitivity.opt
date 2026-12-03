@@ -2129,8 +2129,8 @@
                     <items id="description">Whether the 'Optokinetic - motionless' condition was performed.</items>
                 </term_definitions>
                 <term_definitions code="at0112">
-                    <items id="text">VAS score</items>
-                    <items id="description">Patient-rated intensity of symptoms (e.g. dizziness, disorientation or discomfort) during the 'Optokinetic - motionless' condition, on a visual analog scale (VAS) from 0 (no symptoms) to 10 (the most severe symptoms).</items>
+                    <items id="text">NRS score</items>
+                    <items id="description">Patient-rated intensity of symptoms (e.g. dizziness, disorientation or discomfort) during the 'Optokinetic - motionless' condition, on a numeric rating scale (NRS) from 0 (no symptoms) to 10 (the most severe symptoms).</items>
                 </term_definitions>
                 <term_definitions code="at0113">
                     <items id="text">Comment</items>
@@ -2145,8 +2145,8 @@
                     <items id="description">Whether the 'Optokinetic - movement to the left' condition was performed.</items>
                 </term_definitions>
                 <term_definitions code="at0122">
-                    <items id="text">VAS score</items>
-                    <items id="description">Patient-rated intensity of symptoms (e.g. dizziness, disorientation or discomfort) during the 'Optokinetic - movement to the left' condition, on a visual analog scale (VAS) from 0 (no symptoms) to 10 (the most severe symptoms).</items>
+                    <items id="text">NRS score</items>
+                    <items id="description">Patient-rated intensity of symptoms (e.g. dizziness, disorientation or discomfort) during the 'Optokinetic - movement to the left' condition, on a numeric rating scale (NRS) from 0 (no symptoms) to 10 (the most severe symptoms).</items>
                 </term_definitions>
                 <term_definitions code="at0123">
                     <items id="text">Comment</items>
@@ -2161,8 +2161,8 @@
                     <items id="description">Whether the 'Optokinetic - movement to the right' condition was performed.</items>
                 </term_definitions>
                 <term_definitions code="at0132">
-                    <items id="text">VAS score</items>
-                    <items id="description">Patient-rated intensity of symptoms (e.g. dizziness, disorientation or discomfort) during the 'Optokinetic - movement to the right' condition, on a visual analog scale (VAS) from 0 (no symptoms) to 10 (the most severe symptoms).</items>
+                    <items id="text">NRS score</items>
+                    <items id="description">Patient-rated intensity of symptoms (e.g. dizziness, disorientation or discomfort) during the 'Optokinetic - movement to the right' condition, on a numeric rating scale (NRS) from 0 (no symptoms) to 10 (the most severe symptoms).</items>
                 </term_definitions>
                 <term_definitions code="at0133">
                     <items id="text">Comment</items>
@@ -2177,8 +2177,8 @@
                     <items id="description">Whether the 'Optokinetic - upward movement' condition was performed.</items>
                 </term_definitions>
                 <term_definitions code="at0142">
-                    <items id="text">VAS score</items>
-                    <items id="description">Patient-rated intensity of symptoms (e.g. dizziness, disorientation or discomfort) during the 'Optokinetic - upward movement' condition, on a visual analog scale (VAS) from 0 (no symptoms) to 10 (the most severe symptoms).</items>
+                    <items id="text">NRS score</items>
+                    <items id="description">Patient-rated intensity of symptoms (e.g. dizziness, disorientation or discomfort) during the 'Optokinetic - upward movement' condition, on a numeric rating scale (NRS) from 0 (no symptoms) to 10 (the most severe symptoms).</items>
                 </term_definitions>
                 <term_definitions code="at0143">
                     <items id="text">Comment</items>
@@ -2193,8 +2193,8 @@
                     <items id="description">Whether the 'Optokinetic - downward movement' condition was performed.</items>
                 </term_definitions>
                 <term_definitions code="at0152">
-                    <items id="text">VAS score</items>
-                    <items id="description">Patient-rated intensity of symptoms (e.g. dizziness, disorientation or discomfort) during the 'Optokinetic - downward movement' condition, on a visual analog scale (VAS) from 0 (no symptoms) to 10 (the most severe symptoms).</items>
+                    <items id="text">NRS score</items>
+                    <items id="description">Patient-rated intensity of symptoms (e.g. dizziness, disorientation or discomfort) during the 'Optokinetic - downward movement' condition, on a numeric rating scale (NRS) from 0 (no symptoms) to 10 (the most severe symptoms).</items>
                 </term_definitions>
                 <term_definitions code="at0153">
                     <items id="text">Comment</items>
@@ -2209,8 +2209,8 @@
                     <items id="description">Whether the 'Optical flow - motionless' condition was performed.</items>
                 </term_definitions>
                 <term_definitions code="at0162">
-                    <items id="text">VAS score</items>
-                    <items id="description">Patient-rated intensity of symptoms (e.g. dizziness, disorientation or discomfort) during the 'Optical flow - motionless' condition, on a visual analog scale (VAS) from 0 (no symptoms) to 10 (the most severe symptoms).</items>
+                    <items id="text">NRS score</items>
+                    <items id="description">Patient-rated intensity of symptoms (e.g. dizziness, disorientation or discomfort) during the 'Optical flow - motionless' condition, on a numeric rating scale (NRS) from 0 (no symptoms) to 10 (the most severe symptoms).</items>
                 </term_definitions>
                 <term_definitions code="at0163">
                     <items id="text">Comment</items>
@@ -2225,8 +2225,8 @@
                     <items id="description">Whether the 'Optical flow - forward direction' condition was performed.</items>
                 </term_definitions>
                 <term_definitions code="at0172">
-                    <items id="text">VAS score</items>
-                    <items id="description">Patient-rated intensity of symptoms (e.g. dizziness, disorientation or discomfort) during the 'Optical flow - forward direction' condition, on a visual analog scale (VAS) from 0 (no symptoms) to 10 (the most severe symptoms).</items>
+                    <items id="text">NRS score</items>
+                    <items id="description">Patient-rated intensity of symptoms (e.g. dizziness, disorientation or discomfort) during the 'Optical flow - forward direction' condition, on a numeric rating scale (NRS) from 0 (no symptoms) to 10 (the most severe symptoms).</items>
                 </term_definitions>
                 <term_definitions code="at0173">
                     <items id="text">Comment</items>
@@ -2241,8 +2241,8 @@
                     <items id="description">Whether the 'Optical flow - backward direction' condition was performed.</items>
                 </term_definitions>
                 <term_definitions code="at0182">
-                    <items id="text">VAS score</items>
-                    <items id="description">Patient-rated intensity of symptoms (e.g. dizziness, disorientation or discomfort) during the 'Optical flow - backward direction' condition, on a visual analog scale (VAS) from 0 (no symptoms) to 10 (the most severe symptoms).</items>
+                    <items id="text">NRS score</items>
+                    <items id="description">Patient-rated intensity of symptoms (e.g. dizziness, disorientation or discomfort) during the 'Optical flow - backward direction' condition, on a numeric rating scale (NRS) from 0 (no symptoms) to 10 (the most severe symptoms).</items>
                 </term_definitions>
                 <term_definitions code="at0183">
                     <items id="text">Comment</items>

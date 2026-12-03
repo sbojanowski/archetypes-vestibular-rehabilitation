@@ -19,8 +19,8 @@ description
 		["en"] = <
 			language = <[ISO_639-1::en]>
 			purpose = <"To record the results of an EscalatorVR assessment performed using the Virtualis EscalatorVR virtual reality application, in which the patient rates the intensity of symptoms provoked by observing a moving escalator.">
-			keywords = <"EscalatorVR","escalator","visual vertigo","visually induced dizziness","virtual reality","Virtualis","VAS","vestibular rehabilitation">
-			use = <"Use to record the patient's symptom ratings for the two conditions presented by the Virtualis EscalatorVR virtual reality application: observing a moving escalator at low speed and at high speed. For each condition, record whether it was performed, the symptom rating on a visual analog scale (VAS) from 0 (no symptoms) to 10 (the most severe symptoms), and an optional comment. Repeat the assessment over the course of vestibular rehabilitation to monitor change in symptoms provoked by escalator motion.">
+			keywords = <"EscalatorVR","escalator","visual vertigo","visually induced dizziness","virtual reality","Virtualis","NRS","vestibular rehabilitation">
+			use = <"Use to record the patient's symptom ratings for the two conditions presented by the Virtualis EscalatorVR virtual reality application: observing a moving escalator at low speed and at high speed. For each condition, record whether it was performed, the symptom rating on a numeric rating scale (NRS) from 0 (no symptoms) to 10 (the most severe symptoms), and an optional comment. Repeat the assessment over the course of vestibular rehabilitation to monitor change in symptoms provoked by escalator motion.">
 			misuse = <"Not a diagnostic tool; use as part of a comprehensive vestibular assessment. Not intended to record results of assessments performed with other applications or stimulus sets, whose conditions are not equivalent.">
 		>
 	>
@@ -180,7 +180,7 @@ ontology
 				>
 				["at0112"] = <
 					text = <"NRS score">
-					description = <"Patient-rated intensity of symptoms (e.g. dizziness, disorientation or discomfort) during the 'Observing a moving escalator at low speed' condition, on a visual analog scale (VAS) from 0 (no symptoms) to 10 (the most severe symptoms).">
+					description = <"Patient-rated intensity of symptoms (e.g. dizziness, disorientation or discomfort) during the 'Observing a moving escalator at low speed' condition, on a numeric rating scale (NRS) from 0 (no symptoms) to 10 (the most severe symptoms).">
 				>
 				["at0113"] = <
 					text = <"Comment">
@@ -196,7 +196,7 @@ ontology
 				>
 				["at0122"] = <
 					text = <"NRS score">
-					description = <"Patient-rated intensity of symptoms (e.g. dizziness, disorientation or discomfort) during the 'Observing a moving escalator at high speed' condition, on a visual analog scale (VAS) from 0 (no symptoms) to 10 (the most severe symptoms).">
+					description = <"Patient-rated intensity of symptoms (e.g. dizziness, disorientation or discomfort) during the 'Observing a moving escalator at high speed' condition, on a numeric rating scale (NRS) from 0 (no symptoms) to 10 (the most severe symptoms).">
 				>
 				["at0123"] = <
 					text = <"Comment">

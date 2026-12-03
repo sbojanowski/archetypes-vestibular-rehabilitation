@@ -19,8 +19,8 @@ description
 		["en"] = <
 			language = <[ISO_639-1::en]>
 			purpose = <"To record the results of a CrowdVR assessment performed using the Virtualis CrowdVR virtual reality application, in which the patient rates the intensity of symptoms provoked by exposure to crowded and visually busy everyday environments.">
-			keywords = <"CrowdVR","crowd","visual vertigo","visually induced dizziness","virtual reality","Virtualis","VAS","vestibular rehabilitation">
-			use = <"Use to record the patient's symptom ratings for each of the six virtual environments presented by the Virtualis CrowdVR virtual reality application: shop, narrow corridor, shopping center ground floor, shopping center first floor, metro station and city intersection. For each environment, record whether it was performed, the symptom rating on a visual analog scale (VAS) from 0 (no symptoms) to 10 (the most severe symptoms), and an optional comment. Repeat the assessment over the course of vestibular rehabilitation to monitor change in symptoms provoked by crowded and visually complex environments.">
+			keywords = <"CrowdVR","crowd","visual vertigo","visually induced dizziness","virtual reality","Virtualis","NRS","vestibular rehabilitation">
+			use = <"Use to record the patient's symptom ratings for each of the six virtual environments presented by the Virtualis CrowdVR virtual reality application: shop, narrow corridor, shopping center ground floor, shopping center first floor, metro station and city intersection. For each environment, record whether it was performed, the symptom rating on a numeric rating scale (NRS) from 0 (no symptoms) to 10 (the most severe symptoms), and an optional comment. Repeat the assessment over the course of vestibular rehabilitation to monitor change in symptoms provoked by crowded and visually complex environments.">
 			misuse = <"Not a diagnostic tool; use as part of a comprehensive vestibular assessment. Not intended to record results of assessments performed with other applications or environment sets, whose conditions are not equivalent.">
 		>
 	>
@@ -320,7 +320,7 @@ ontology
 				>
 				["at0112"] = <
 					text = <"NRS score">
-					description = <"Patient-rated intensity of symptoms (e.g. dizziness, disorientation or discomfort) during the 'Shop environment', on a visual analog scale (VAS) from 0 (no symptoms) to 10 (the most severe symptoms).">
+					description = <"Patient-rated intensity of symptoms (e.g. dizziness, disorientation or discomfort) during the 'Shop environment', on a numeric rating scale (NRS) from 0 (no symptoms) to 10 (the most severe symptoms).">
 				>
 				["at0113"] = <
 					text = <"Comment">
@@ -336,7 +336,7 @@ ontology
 				>
 				["at0122"] = <
 					text = <"NRS score">
-					description = <"Patient-rated intensity of symptoms (e.g. dizziness, disorientation or discomfort) during the 'Narrow corridor environment', on a visual analog scale (VAS) from 0 (no symptoms) to 10 (the most severe symptoms).">
+					description = <"Patient-rated intensity of symptoms (e.g. dizziness, disorientation or discomfort) during the 'Narrow corridor environment', on a numeric rating scale (NRS) from 0 (no symptoms) to 10 (the most severe symptoms).">
 				>
 				["at0123"] = <
 					text = <"Comment">
@@ -352,7 +352,7 @@ ontology
 				>
 				["at0132"] = <
 					text = <"NRS score">
-					description = <"Patient-rated intensity of symptoms (e.g. dizziness, disorientation or discomfort) during the 'Shopping center ground floor environment', on a visual analog scale (VAS) from 0 (no symptoms) to 10 (the most severe symptoms).">
+					description = <"Patient-rated intensity of symptoms (e.g. dizziness, disorientation or discomfort) during the 'Shopping center ground floor environment', on a numeric rating scale (NRS) from 0 (no symptoms) to 10 (the most severe symptoms).">
 				>
 				["at0133"] = <
 					text = <"Comment">
@@ -368,7 +368,7 @@ ontology
 				>
 				["at0142"] = <
 					text = <"NRS score">
-					description = <"Patient-rated intensity of symptoms (e.g. dizziness, disorientation or discomfort) during the 'Shopping center first floor environment', on a visual analog scale (VAS) from 0 (no symptoms) to 10 (the most severe symptoms).">
+					description = <"Patient-rated intensity of symptoms (e.g. dizziness, disorientation or discomfort) during the 'Shopping center first floor environment', on a numeric rating scale (NRS) from 0 (no symptoms) to 10 (the most severe symptoms).">
 				>
 				["at0143"] = <
 					text = <"Comment">
@@ -384,7 +384,7 @@ ontology
 				>
 				["at0152"] = <
 					text = <"NRS score">
-					description = <"Patient-rated intensity of symptoms (e.g. dizziness, disorientation or discomfort) during the 'Metro station environment', on a visual analog scale (VAS) from 0 (no symptoms) to 10 (the most severe symptoms).">
+					description = <"Patient-rated intensity of symptoms (e.g. dizziness, disorientation or discomfort) during the 'Metro station environment', on a numeric rating scale (NRS) from 0 (no symptoms) to 10 (the most severe symptoms).">
 				>
 				["at0153"] = <
 					text = <"Comment">
@@ -400,7 +400,7 @@ ontology
 				>
 				["at0162"] = <
 					text = <"NRS score">
-					description = <"Patient-rated intensity of symptoms (e.g. dizziness, disorientation or discomfort) during the 'City intersection environment', on a visual analog scale (VAS) from 0 (no symptoms) to 10 (the most severe symptoms).">
+					description = <"Patient-rated intensity of symptoms (e.g. dizziness, disorientation or discomfort) during the 'City intersection environment', on a numeric rating scale (NRS) from 0 (no symptoms) to 10 (the most severe symptoms).">
 				>
 				["at0163"] = <
 					text = <"Comment">

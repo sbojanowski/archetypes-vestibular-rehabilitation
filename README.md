@@ -320,49 +320,49 @@ OBSERVATION  openEHR-EHR-OBSERVATION.visual_motion_sensitivity.v1   "Visual Moti
 │        ├─ CLUSTER "Optokinetic - motionless"  [0..1]
 │        │  ├─ ELEMENT "Assessment status"          DV_CODED_TEXT  [0..1]
 │        │  │        local codes: Performed | Not performed | Partially performed
-│        │  ├─ ELEMENT "VAS score"                  DV_QUANTITY    [0..1]
+│        │  ├─ ELEMENT "NRS score"                  DV_QUANTITY    [0..1]
 │        │  │        property: Qualified real, units "1", range 0..10, precision 0 or 1
 │        │  └─ ELEMENT "Comment"                    DV_TEXT        [0..1]
 │        ├─ CLUSTER "Optokinetic - movement to the left"  [0..1]
 │        │  ├─ ELEMENT "Assessment status"          DV_CODED_TEXT  [0..1]
 │        │  │        local codes: Performed | Not performed | Partially performed
-│        │  ├─ ELEMENT "VAS score"                  DV_QUANTITY    [0..1]
+│        │  ├─ ELEMENT "NRS score"                  DV_QUANTITY    [0..1]
 │        │  │        property: Qualified real, units "1", range 0..10, precision 0 or 1
 │        │  └─ ELEMENT "Comment"                    DV_TEXT        [0..1]
 │        ├─ CLUSTER "Optokinetic - movement to the right"  [0..1]
 │        │  ├─ ELEMENT "Assessment status"          DV_CODED_TEXT  [0..1]
 │        │  │        local codes: Performed | Not performed | Partially performed
-│        │  ├─ ELEMENT "VAS score"                  DV_QUANTITY    [0..1]
+│        │  ├─ ELEMENT "NRS score"                  DV_QUANTITY    [0..1]
 │        │  │        property: Qualified real, units "1", range 0..10, precision 0 or 1
 │        │  └─ ELEMENT "Comment"                    DV_TEXT        [0..1]
 │        ├─ CLUSTER "Optokinetic - upward movement"  [0..1]
 │        │  ├─ ELEMENT "Assessment status"          DV_CODED_TEXT  [0..1]
 │        │  │        local codes: Performed | Not performed | Partially performed
-│        │  ├─ ELEMENT "VAS score"                  DV_QUANTITY    [0..1]
+│        │  ├─ ELEMENT "NRS score"                  DV_QUANTITY    [0..1]
 │        │  │        property: Qualified real, units "1", range 0..10, precision 0 or 1
 │        │  └─ ELEMENT "Comment"                    DV_TEXT        [0..1]
 │        ├─ CLUSTER "Optokinetic - downward movement"  [0..1]
 │        │  ├─ ELEMENT "Assessment status"          DV_CODED_TEXT  [0..1]
 │        │  │        local codes: Performed | Not performed | Partially performed
-│        │  ├─ ELEMENT "VAS score"                  DV_QUANTITY    [0..1]
+│        │  ├─ ELEMENT "NRS score"                  DV_QUANTITY    [0..1]
 │        │  │        property: Qualified real, units "1", range 0..10, precision 0 or 1
 │        │  └─ ELEMENT "Comment"                    DV_TEXT        [0..1]
 │        ├─ CLUSTER "Optical flow - motionless"  [0..1]
 │        │  ├─ ELEMENT "Assessment status"          DV_CODED_TEXT  [0..1]
 │        │  │        local codes: Performed | Not performed | Partially performed
-│        │  ├─ ELEMENT "VAS score"                  DV_QUANTITY    [0..1]
+│        │  ├─ ELEMENT "NRS score"                  DV_QUANTITY    [0..1]
 │        │  │        property: Qualified real, units "1", range 0..10, precision 0 or 1
 │        │  └─ ELEMENT "Comment"                    DV_TEXT        [0..1]
 │        ├─ CLUSTER "Optical flow - forward direction"  [0..1]
 │        │  ├─ ELEMENT "Assessment status"          DV_CODED_TEXT  [0..1]
 │        │  │        local codes: Performed | Not performed | Partially performed
-│        │  ├─ ELEMENT "VAS score"                  DV_QUANTITY    [0..1]
+│        │  ├─ ELEMENT "NRS score"                  DV_QUANTITY    [0..1]
 │        │  │        property: Qualified real, units "1", range 0..10, precision 0 or 1
 │        │  └─ ELEMENT "Comment"                    DV_TEXT        [0..1]
 │        ├─ CLUSTER "Optical flow - backward direction"  [0..1]
 │        │  ├─ ELEMENT "Assessment status"          DV_CODED_TEXT  [0..1]
 │        │  │        local codes: Performed | Not performed | Partially performed
-│        │  ├─ ELEMENT "VAS score"                  DV_QUANTITY    [0..1]
+│        │  ├─ ELEMENT "NRS score"                  DV_QUANTITY    [0..1]
 │        │  │        property: Qualified real, units "1", range 0..10, precision 0 or 1
 │        │  └─ ELEMENT "Comment"                    DV_TEXT        [0..1]
 │        └─ ELEMENT "Comment"                       DV_TEXT        [0..1]
@@ -382,37 +382,37 @@ OBSERVATION  openEHR-EHR-OBSERVATION.crowd_vr_assessment.v1   "CrowdVR assessmen
 │        ├─ CLUSTER "Shop environment"  [0..1]
 │        │  ├─ ELEMENT "Assessment status"          DV_CODED_TEXT  [0..1]
 │        │  │        local codes: Performed | Not performed | Partially performed
-│        │  ├─ ELEMENT "VAS score"                  DV_QUANTITY    [0..1]
+│        │  ├─ ELEMENT "NRS score"                  DV_QUANTITY    [0..1]
 │        │  │        property: Qualified real, units "1", range 0..10, precision 0 or 1
 │        │  └─ ELEMENT "Comment"                    DV_TEXT        [0..1]
 │        ├─ CLUSTER "Narrow corridor environment"  [0..1]
 │        │  ├─ ELEMENT "Assessment status"          DV_CODED_TEXT  [0..1]
 │        │  │        local codes: Performed | Not performed | Partially performed
-│        │  ├─ ELEMENT "VAS score"                  DV_QUANTITY    [0..1]
+│        │  ├─ ELEMENT "NRS score"                  DV_QUANTITY    [0..1]
 │        │  │        property: Qualified real, units "1", range 0..10, precision 0 or 1
 │        │  └─ ELEMENT "Comment"                    DV_TEXT        [0..1]
 │        ├─ CLUSTER "Shopping center ground floor environment"  [0..1]
 │        │  ├─ ELEMENT "Assessment status"          DV_CODED_TEXT  [0..1]
 │        │  │        local codes: Performed | Not performed | Partially performed
-│        │  ├─ ELEMENT "VAS score"                  DV_QUANTITY    [0..1]
+│        │  ├─ ELEMENT "NRS score"                  DV_QUANTITY    [0..1]
 │        │  │        property: Qualified real, units "1", range 0..10, precision 0 or 1
 │        │  └─ ELEMENT "Comment"                    DV_TEXT        [0..1]
 │        ├─ CLUSTER "Shopping center first floor environment"  [0..1]
 │        │  ├─ ELEMENT "Assessment status"          DV_CODED_TEXT  [0..1]
 │        │  │        local codes: Performed | Not performed | Partially performed
-│        │  ├─ ELEMENT "VAS score"                  DV_QUANTITY    [0..1]
+│        │  ├─ ELEMENT "NRS score"                  DV_QUANTITY    [0..1]
 │        │  │        property: Qualified real, units "1", range 0..10, precision 0 or 1
 │        │  └─ ELEMENT "Comment"                    DV_TEXT        [0..1]
 │        ├─ CLUSTER "Metro station environment"  [0..1]
 │        │  ├─ ELEMENT "Assessment status"          DV_CODED_TEXT  [0..1]
 │        │  │        local codes: Performed | Not performed | Partially performed
-│        │  ├─ ELEMENT "VAS score"                  DV_QUANTITY    [0..1]
+│        │  ├─ ELEMENT "NRS score"                  DV_QUANTITY    [0..1]
 │        │  │        property: Qualified real, units "1", range 0..10, precision 0 or 1
 │        │  └─ ELEMENT "Comment"                    DV_TEXT        [0..1]
 │        ├─ CLUSTER "City intersection environment"  [0..1]
 │        │  ├─ ELEMENT "Assessment status"          DV_CODED_TEXT  [0..1]
 │        │  │        local codes: Performed | Not performed | Partially performed
-│        │  ├─ ELEMENT "VAS score"                  DV_QUANTITY    [0..1]
+│        │  ├─ ELEMENT "NRS score"                  DV_QUANTITY    [0..1]
 │        │  │        property: Qualified real, units "1", range 0..10, precision 0 or 1
 │        │  └─ ELEMENT "Comment"                    DV_TEXT        [0..1]
 │        └─ ELEMENT "Comment"                       DV_TEXT        [0..1]
@@ -432,13 +432,13 @@ OBSERVATION  openEHR-EHR-OBSERVATION.escalator_vr_assessment.v1   "EscalatorVR a
 │        ├─ CLUSTER "Observing a moving escalator at low speed"  [0..1]
 │        │  ├─ ELEMENT "Assessment status"          DV_CODED_TEXT  [0..1]
 │        │  │        local codes: Performed | Not performed | Partially performed
-│        │  ├─ ELEMENT "VAS score"                  DV_QUANTITY    [0..1]
+│        │  ├─ ELEMENT "NRS score"                  DV_QUANTITY    [0..1]
 │        │  │        property: Qualified real, units "1", range 0..10, precision 0 or 1
 │        │  └─ ELEMENT "Comment"                    DV_TEXT        [0..1]
 │        ├─ CLUSTER "Observing a moving escalator at high speed"  [0..1]
 │        │  ├─ ELEMENT "Assessment status"          DV_CODED_TEXT  [0..1]
 │        │  │        local codes: Performed | Not performed | Partially performed
-│        │  ├─ ELEMENT "VAS score"                  DV_QUANTITY    [0..1]
+│        │  ├─ ELEMENT "NRS score"                  DV_QUANTITY    [0..1]
 │        │  │        property: Qualified real, units "1", range 0..10, precision 0 or 1
 │        │  └─ ELEMENT "Comment"                    DV_TEXT        [0..1]
 │        └─ ELEMENT "Comment"                       DV_TEXT        [0..1]

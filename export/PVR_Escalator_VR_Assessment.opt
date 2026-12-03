@@ -941,8 +941,8 @@
                     <items id="description">Whether the 'Observing a moving escalator at low speed' condition was performed.</items>
                 </term_definitions>
                 <term_definitions code="at0112">
-                    <items id="text">VAS score</items>
-                    <items id="description">Patient-rated intensity of symptoms (e.g. dizziness, disorientation or discomfort) during the 'Observing a moving escalator at low speed' condition, on a visual analog scale (VAS) from 0 (no symptoms) to 10 (the most severe symptoms).</items>
+                    <items id="text">NRS score</items>
+                    <items id="description">Patient-rated intensity of symptoms (e.g. dizziness, disorientation or discomfort) during the 'Observing a moving escalator at low speed' condition, on a numeric rating scale (NRS) from 0 (no symptoms) to 10 (the most severe symptoms).</items>
                 </term_definitions>
                 <term_definitions code="at0113">
                     <items id="text">Comment</items>
@@ -957,8 +957,8 @@
                     <items id="description">Whether the 'Observing a moving escalator at high speed' condition was performed.</items>
                 </term_definitions>
                 <term_definitions code="at0122">
-                    <items id="text">VAS score</items>
-                    <items id="description">Patient-rated intensity of symptoms (e.g. dizziness, disorientation or discomfort) during the 'Observing a moving escalator at high speed' condition, on a visual analog scale (VAS) from 0 (no symptoms) to 10 (the most severe symptoms).</items>
+                    <items id="text">NRS score</items>
+                    <items id="description">Patient-rated intensity of symptoms (e.g. dizziness, disorientation or discomfort) during the 'Observing a moving escalator at high speed' condition, on a numeric rating scale (NRS) from 0 (no symptoms) to 10 (the most severe symptoms).</items>
                 </term_definitions>
                 <term_definitions code="at0123">
                     <items id="text">Comment</items>

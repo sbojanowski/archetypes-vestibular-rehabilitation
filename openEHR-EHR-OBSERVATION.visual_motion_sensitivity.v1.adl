@@ -19,8 +19,8 @@ description
 		["en"] = <
 			language = <[ISO_639-1::en]>
 			purpose = <"To record the results of a Visual Motion Sensitivity assessment performed using the Virtualis Visual Motion Sensitivity virtual reality application, in which the patient rates the intensity of symptoms provoked by optokinetic and optical flow visual stimuli.">
-			keywords = <"visual motion sensitivity","visual vertigo","optokinetic","optical flow","virtual reality","Virtualis","VAS","vestibular rehabilitation">
-			use = <"Use to record the patient's symptom ratings for each of the eight visual stimulus conditions presented by the Virtualis Visual Motion Sensitivity virtual reality application: five optokinetic conditions (motionless, movement to the left, movement to the right, upward movement, downward movement) and three optical flow conditions (motionless, forward direction, backward direction). For each condition, record whether it was performed, the symptom rating on a visual analog scale (VAS) from 0 (no symptoms) to 10 (the most severe symptoms), and an optional comment. Repeat the assessment over the course of vestibular rehabilitation to monitor change in visual motion sensitivity.">
+			keywords = <"visual motion sensitivity","visual vertigo","optokinetic","optical flow","virtual reality","Virtualis","NRS","vestibular rehabilitation">
+			use = <"Use to record the patient's symptom ratings for each of the eight visual stimulus conditions presented by the Virtualis Visual Motion Sensitivity virtual reality application: five optokinetic conditions (motionless, movement to the left, movement to the right, upward movement, downward movement) and three optical flow conditions (motionless, forward direction, backward direction). For each condition, record whether it was performed, the symptom rating on a numeric rating scale (NRS) from 0 (no symptoms) to 10 (the most severe symptoms), and an optional comment. Repeat the assessment over the course of vestibular rehabilitation to monitor change in visual motion sensitivity.">
 			misuse = <"Not a diagnostic tool; use as part of a comprehensive vestibular assessment. Not intended to record results of visual motion sensitivity assessments performed with other applications or stimulus sets, whose conditions are not equivalent.">
 		>
 	>
@@ -390,7 +390,7 @@ ontology
 				>
 				["at0112"] = <
 					text = <"NRS score">
-					description = <"Patient-rated intensity of symptoms (e.g. dizziness, disorientation or discomfort) during the 'Optokinetic - motionless' condition, on a visual analog scale (VAS) from 0 (no symptoms) to 10 (the most severe symptoms).">
+					description = <"Patient-rated intensity of symptoms (e.g. dizziness, disorientation or discomfort) during the 'Optokinetic - motionless' condition, on a numeric rating scale (NRS) from 0 (no symptoms) to 10 (the most severe symptoms).">
 				>
 				["at0113"] = <
 					text = <"Comment">
@@ -406,7 +406,7 @@ ontology
 				>
 				["at0122"] = <
 					text = <"NRS score">
-					description = <"Patient-rated intensity of symptoms (e.g. dizziness, disorientation or discomfort) during the 'Optokinetic - movement to the left' condition, on a visual analog scale (VAS) from 0 (no symptoms) to 10 (the most severe symptoms).">
+					description = <"Patient-rated intensity of symptoms (e.g. dizziness, disorientation or discomfort) during the 'Optokinetic - movement to the left' condition, on a numeric rating scale (NRS) from 0 (no symptoms) to 10 (the most severe symptoms).">
 				>
 				["at0123"] = <
 					text = <"Comment">
@@ -422,7 +422,7 @@ ontology
 				>
 				["at0132"] = <
 					text = <"NRS score">
-					description = <"Patient-rated intensity of symptoms (e.g. dizziness, disorientation or discomfort) during the 'Optokinetic - movement to the right' condition, on a visual analog scale (VAS) from 0 (no symptoms) to 10 (the most severe symptoms).">
+					description = <"Patient-rated intensity of symptoms (e.g. dizziness, disorientation or discomfort) during the 'Optokinetic - movement to the right' condition, on a numeric rating scale (NRS) from 0 (no symptoms) to 10 (the most severe symptoms).">
 				>
 				["at0133"] = <
 					text = <"Comment">
@@ -438,7 +438,7 @@ ontology
 				>
 				["at0142"] = <
 					text = <"NRS score">
-					description = <"Patient-rated intensity of symptoms (e.g. dizziness, disorientation or discomfort) during the 'Optokinetic - upward movement' condition, on a visual analog scale (VAS) from 0 (no symptoms) to 10 (the most severe symptoms).">
+					description = <"Patient-rated intensity of symptoms (e.g. dizziness, disorientation or discomfort) during the 'Optokinetic - upward movement' condition, on a numeric rating scale (NRS) from 0 (no symptoms) to 10 (the most severe symptoms).">
 				>
 				["at0143"] = <
 					text = <"Comment">
@@ -454,7 +454,7 @@ ontology
 				>
 				["at0152"] = <
 					text = <"NRS score">
-					description = <"Patient-rated intensity of symptoms (e.g. dizziness, disorientation or discomfort) during the 'Optokinetic - downward movement' condition, on a visual analog scale (VAS) from 0 (no symptoms) to 10 (the most severe symptoms).">
+					description = <"Patient-rated intensity of symptoms (e.g. dizziness, disorientation or discomfort) during the 'Optokinetic - downward movement' condition, on a numeric rating scale (NRS) from 0 (no symptoms) to 10 (the most severe symptoms).">
 				>
 				["at0153"] = <
 					text = <"Comment">
@@ -470,7 +470,7 @@ ontology
 				>
 				["at0162"] = <
 					text = <"NRS score">
-					description = <"Patient-rated intensity of symptoms (e.g. dizziness, disorientation or discomfort) during the 'Optical flow - motionless' condition, on a visual analog scale (VAS) from 0 (no symptoms) to 10 (the most severe symptoms).">
+					description = <"Patient-rated intensity of symptoms (e.g. dizziness, disorientation or discomfort) during the 'Optical flow - motionless' condition, on a numeric rating scale (NRS) from 0 (no symptoms) to 10 (the most severe symptoms).">
 				>
 				["at0163"] = <
 					text = <"Comment">
@@ -486,7 +486,7 @@ ontology
 				>
 				["at0172"] = <
 					text = <"NRS score">
-					description = <"Patient-rated intensity of symptoms (e.g. dizziness, disorientation or discomfort) during the 'Optical flow - forward direction' condition, on a visual analog scale (VAS) from 0 (no symptoms) to 10 (the most severe symptoms).">
+					description = <"Patient-rated intensity of symptoms (e.g. dizziness, disorientation or discomfort) during the 'Optical flow - forward direction' condition, on a numeric rating scale (NRS) from 0 (no symptoms) to 10 (the most severe symptoms).">
 				>
 				["at0173"] = <
 					text = <"Comment">
@@ -502,7 +502,7 @@ ontology
 				>
 				["at0182"] = <
 					text = <"NRS score">
-					description = <"Patient-rated intensity of symptoms (e.g. dizziness, disorientation or discomfort) during the 'Optical flow - backward direction' condition, on a visual analog scale (VAS) from 0 (no symptoms) to 10 (the most severe symptoms).">
+					description = <"Patient-rated intensity of symptoms (e.g. dizziness, disorientation or discomfort) during the 'Optical flow - backward direction' condition, on a numeric rating scale (NRS) from 0 (no symptoms) to 10 (the most severe symptoms).">
 				>
 				["at0183"] = <
 					text = <"Comment">
